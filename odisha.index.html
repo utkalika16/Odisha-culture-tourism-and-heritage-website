@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Odisha State Website</title>
+    <link rel="stylesheet" href="odisha.css">
+</head>
+<body>
+
+<header>
+    <h1>Odisha</h1>
+    <p>The Soul of Incredible India</p>
+</header>
+
+<nav>
+    <a href="odisha.index.html">Home</a>
+    <a href="odisha.district.html">Districts</a>
+    <a href="odisha.culture.html">Culture</a>
+</nav>
+
+<div class="hero">
+    <img src="../odia.jpg" alt="Odisha Image" id="img">
+</div>
+
+<div class="content">
+
+    <div class="info-section">
+
+        <div class="about-box">
+            <div id="about">
+                <h2>About Odisha</h2>
+                <p>Odisha is a culturally rich state known for temples, beaches, dance forms, and festivals.</p>
+            </div>
+        </div>
+
+        <div class="tourist-box">
+            <h3>Major Tourist Attractions</h3>
+            <list>
+            <ul>
+                <li>Konark Sun Temple</li>
+                <li>Puri Jagannath Temple</li>
+                <li>Chilika Lake</li>
+                <li>Lingaraj Temple</li>
+            </ul>
+            </list>
+        </div>
+
+    </div>
+
+    <h3>Visitor Enquiry Form</h3>
+    <form action="https://odishatourism.gov.in/content/tourism/en.html" method="GET">
+        <fieldset>
+                <legend>personal details</legend>
+                <fieldset>
+                <legend>Name</legend>
+            <div>
+                <label for="fname">First Name :</label>
+                <input type="text" name="uname" id="fname" required>
+                </div>
+                <div>
+                <label for="lname">Last Name :</label>
+                <input type="text" name="uname" id="lname" required>
+            </div>
+            </fieldset>
+        <fieldset>
+                <legend>Contact details</legend>
+            <div>
+                <label for="contact"> Contact No : </label>
+                <input type="tel" name="contact" id="contact" placeholder="+911234567890" pattern="[0-9]{10}">
+            </div>
+            <div>
+                <label for="mail"> Email :</label>
+                <input type="email" name="mail" id="mail" placeholder="abc@gmail.com" >
+            </div>
+            </fieldset>
+            </fieldset>
+        Interested Place:
+        <select>
+            <option>Puri</option>
+            <option>Konark</option>
+            <option>Bhubaneswar</option>
+        </select><br><br>
+        <button type="submit">submit</button>
+    </form>
+</div>
+
+<footer>
+    <p>Odisha Tourism</p>
+</footer>
+
+</body>
+</html>
+
+

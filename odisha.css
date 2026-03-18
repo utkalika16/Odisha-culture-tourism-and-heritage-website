@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #d5f6d5;
+}
+
+header {
+    background: linear-gradient(to right, #006400, #2ecc71);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #145a32;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 25px;
+}
+
+h2 {
+    color: #1e8449;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 2px solid #27ae60;
+}
+
+th {
+    background-color: #27ae60;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+form {
+    background-color: #e9f7ef;
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #145a32;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+.info-section {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.about-box, .tourist-box {
+    flex: 1;
+    min-width: 300px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+.about-box:hover{
+    transform:translateY(-10px)scale(1.05);
+}
+.tourist-box:hover{
+    transform:translateY(-10px)scale(1.05);
+}
+
+/* #img {
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+#img:hover {
+    transform: scale(1.05);
+} */
+
+
+#img {
+    width: 100%;
+    opacity: 0;
+    animation: fadeIn 2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
